@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>fotodrop — 2026 · ver.1.2</title>
+<title>fotodrop — 2026 · ver.1.6</title><meta property="og:title" content="fotodrop — 2026"><meta property="og:description" content="Pull the curtain aside to enter · Created by Mayo · 2026"><meta property="og:type" content="website"><meta property="og:url" content="https://mayofu.github.io/fotodrop/"><meta property="og:image" content="https://mayofu.github.io/fotodrop/preview.jpg"><meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face {
   font-family: machine;
@@ -1672,8 +1672,6 @@ function drawQR(ctx){
   const url=boothURL(), matrix=url&&siteQR(url);
   if(!matrix)return;
   const ink=palette[colors[1]][1];
-  ctx.fillStyle=colors[1]===1?'#fff':'#000';
-  ctx.fillRect(555,988,90,90);
   ctx.fillStyle=ink;
   matrix.forEach((row,y)=>row.forEach((bit,x)=>{if(bit)ctx.fillRect(563+x*2,996+y*2,2,2)}));
 }
